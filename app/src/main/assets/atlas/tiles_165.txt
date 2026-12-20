@@ -1,0 +1,9 @@
+faceW=165
+faceH=195
+depth=18
+cellW=197
+cellH=227
+faceX=2
+faceY=2
+cols=10
+sprites=43

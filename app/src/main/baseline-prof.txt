@@ -1,0 +1,6 @@
+# Compile the whole (tiny) app ahead of time: game engine, view, chrome.
+HSPLcom/ernestlph/mahjong/**;->**(**)**
+Lcom/ernestlph/mahjong/**;
+HSPLkotlin/collections/**;->**(**)**
+HSPLkotlin/jvm/internal/**;->**(**)**
+Lkotlin/collections/**;
